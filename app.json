@@ -1,4 +1,34 @@
 {
-  "name": "portfolio",
-  "slug": "portfolio"
+  "expo": {
+    "name": "my portfolio",
+    "slug": "my-portfolio",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logo.png",
+    "splash": {
+      "image": "./assets/logo.png",
+      "resizeMode": "cover",
+      "backgroundColor": "#ffffff"
+    },
+    "userInterfaceStyle": "automatic",
+
+    "ios": {
+      "supportsTablet": true,
+      "icon": "./assets/logo.png",
+      "iconBackgroundColor": "#ffffff",
+      "iconBackgroundVisible": false  
+    },
+
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/logo.png",
+        "backgroundColor": "#ffffff"   
+      },
+      "package": "com.siyad19.myapp"
+    },
+
+    "web": {
+      "favicon": "./assets/logo.png"
+    }
+  }
 }
